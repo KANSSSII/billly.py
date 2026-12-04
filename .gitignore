@@ -1,0 +1,25 @@
+# Build artifacts
+dist/
+build/
+*.spec.bak
+
+# PyInstaller work files
+*.manifest
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+
+# App data (never commit secrets or the encrypted vault)
+vault.enc
+state.enc
+*.log
+.env
